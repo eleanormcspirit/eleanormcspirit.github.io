@@ -1,6 +1,18 @@
 # Your talks, newest first. To add one, copy a block, paste it at the top and edit it.
 # Keep the quotation marks. Write dates as "Month Year". "place" is optional.
 
+- when: "February 2027"
+  event: "Algebra and Number Theory Seminar"
+  place: "Oregon State University"
+
+- when: "May 2026"
+  event: "38th Automorphic Forms Workshop"
+  place: "Kansas State University"
+
+- when: "February 2026"
+  event: "Colloquium"
+  place: Cal Poly, San Luis Obispo
+
 - when: "January 2026"
   event: "JMM AWM Session on Recent Developments by Women in Mathematical Physics"
 
