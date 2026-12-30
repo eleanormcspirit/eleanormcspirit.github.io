@@ -1,0 +1,41 @@
+# Your papers, newest first. To add one, copy a block, paste it at the top and edit it.
+# Keep the quotation marks. "url" is optional. *Asterisks* make italics.
+
+- title: "Quantum Modular Forms and Resurgence"
+  authors: "Eleanor McSpirit and Larry Rolen"
+  venue: "Submitted for publication, 2025"
+  url: "https://arxiv.org/abs/2505.00799"
+
+- title: "Infinite Families of Quantum Modular 3-Manifold Invariants"
+  authors: "Louisa Liles and Eleanor McSpirit"
+  venue: "*Communications in Number Theory and Physics* 18 (2024), no. 1, 237–260"
+  url: "https://arxiv.org/abs/2306.14765"
+
+- title: "Hypergeometry and the AGM over Finite Fields"
+  authors: "Eleanor McSpirit and Ken Ono"
+  venue: "To appear in *Contemporary Mathematics*, American Mathematical Society"
+  url: "https://arxiv.org/abs/2302.10387"
+
+- title: "Swinnerton-Dyer and the Ramanujan Congruences for τ(*n*)"
+  authors: "Eleanor McSpirit"
+  venue: "Accepted for publication in the *Ramanujan Handbook*, Springer"
+
+- title: "K3 Surfaces and Ramanujan’s Sum of Two Cubes"
+  authors: "Eleanor McSpirit"
+  venue: "Accepted for publication in the *Ramanujan Handbook*, Springer"
+
+- title: "Zeros in the Character Tables of Symmetric Groups with an ℓ-Core Index"
+  authors: "Eleanor McSpirit and Ken Ono"
+  venue: "*Canadian Mathematical Bulletin* 66 (2), 467–476"
+  url: "https://www.cambridge.org/core/journals/canadian-mathematical-bulletin/article/zeros-in-the-character-tables-of-symmetric-groups-with-an-ell-core-index/3E5750E7531B430764211FCD332CD7E7"
+
+- title: "On the Number of 2-Hooks and 3-Hooks of Integer Partitions"
+  authors: "Eleanor McSpirit and Kristen Scheckelhoff"
+  venue: "*Bulletin of the Australian Mathematical Society* (2022), 1–8"
+  url: "https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/on-the-number-of-2hooks-and-3hooks-of-integer-partitions/643A8020D3571F35148FEF7896B4DE40"
+
+- title: "Algebraic Relations Between Partition Functions and the *j*-Function"
+  authors: "Alice Lin, Eleanor McSpirit, and Adit Vishnu"
+  venue: "*Research in Number Theory* 6, 2 (2020)"
+  url: "https://link.springer.com/article/10.1007/s40993-019-0177-7"
+  arxiv: "1907.07763"

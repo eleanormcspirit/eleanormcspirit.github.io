@@ -1,0 +1,117 @@
+/*-- scss:defaults --*/
+// Change colors here.
+$green: #1d4d3b;
+$gold: #8a6a12;   // links under the pointer
+$pale: #edf3ef;   // light green boxes
+$tile: #f3e3b3;   // fundamental domain on the home page
+$tile-pick: #cfe1d7;   // tile under the pointer
+$ink: #22302a;
+
+$primary: $green;
+$body-color: $ink;
+$link-color: $green;
+$link-hover-color: $gold;
+$link-decoration: underline;
+$font-family-sans-serif: "Alegreya Sans", system-ui, sans-serif;
+$font-size-root: 20px;
+$line-height-base: 1.5;
+
+/*-- scss:rules --*/
+// The interactive drawing reads its colors from here.
+:root { --green: #{$green}; --tile: #{$tile}; --tile-pick: #{$tile-pick}; }
+
+@font-face { font-family: "Alegreya"; src: url("theme/fonts/Alegreya.woff") format("woff"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("theme/fonts/Alegreya-Italic.woff") format("woff"); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("theme/fonts/AlegreyaSans-Regular.woff") format("woff"); font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("theme/fonts/AlegreyaSans-Italic.woff") format("woff"); font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("theme/fonts/AlegreyaSans-Medium.woff") format("woff"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("theme/fonts/AlegreyaSans-Bold.woff") format("woff"); font-weight: 700; font-display: swap; }
+
+$serif: "Alegreya", Georgia, serif;
+$wide: 1168px;    // page width, with 24px on each side
+$rule: 1.5px solid $green;
+
+body { overflow-x: clip; }
+h1, h2, h3 { font-family: $serif; font-weight: 500; color: $green; opacity: 1 !important; }
+a { font-weight: inherit;  text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:focus-visible { outline: 3px solid $gold; outline-offset: 2px; }
+
+// Drawing and menu
+.strip { width: 100vw; margin-left: calc(50% - 50vw); height: clamp(104px, 8vw + 72px, 150px); background: url("theme/header.svg") 78% 100% / cover no-repeat; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 44px; padding: 13px 0 14px !important; border-bottom: $rule; font: 400 22px/1.5 $serif;
+  a { color: $green; text-decoration: none; &:hover { color: $gold; text-decoration: underline; } }
+  a[aria-current] { font-weight: 700; } }
+
+// Page width
+#quarto-content { display: block !important; max-width: $wide; margin: 0 auto; padding: 0 24px 72px !important; }
+#quarto-content main { max-width: none; margin: 0 !important; padding: 0 !important; }
+#quarto-content main > :not(.strip, .menu, .intro, .lower) { max-width: 780px; }
+#title-block-header { margin: 48px 0 32px; }
+#title-block-header h1.title { margin: 0; font-weight: 400; font-size: clamp(40px, 2.8vw + 29px, 60px); line-height: 1.05; }
+main h2 { border: 0 !important; padding: 0; margin: 44px 0 18px; font-size: 28px; font-weight: 400; font-style: italic; line-height: 1.2; }
+
+// Home page. Sizes shrink smoothly with the window; below 720px the page becomes one column, in one step.
+#quarto-content:has(.intro) { display: flex !important; flex-direction: column; min-height: 100vh; padding-bottom: 0 !important; }
+#quarto-content:has(.intro) .menu { border: 0; padding: 26px 0 22px !important; }
+.intro { position: relative; overflow: hidden; background: $pale; border-radius: 16px; --photo: clamp(200px, 30vw - 16px, 320px); --gap: clamp(30px, 4.5vw - 2px, 48px);
+  padding: 40px 20px 40px calc(var(--photo) + var(--gap)) !important;
+  .portrait { position: absolute; inset: 0 auto 0 0; width: var(--photo); height: 100%; object-fit: cover; object-position: 50% 30%; }
+  > p, > figure, > .quarto-figure, .quarto-figure figure { margin: 0; line-height: 0; } }
+.intro-text {
+  section, h1 { margin: 0 !important; padding: 0 !important; border: 0; }
+  h1 { margin: 0; font-weight: 400; font-size: clamp(44px, 8.6vw - 18px, 82px); line-height: 1; }
+  p { margin: 16px 0 0; font-size: 19px; }
+  h1 + p { margin-top: 18px; font-size: clamp(21px, 1vw + 14px, 25px); line-height: 1.35; }
+  // The last line of name-and-contact.md becomes a row of buttons.
+  p:last-child { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  p:last-child a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 15px; background: #fff; border: 1px solid $green; border-radius: 6px; font-size: 18px; line-height: 1; text-decoration: none; }
+  p:last-child a:hover { background: $green; color: #fff; }
+  // Icons, chosen by the address of the link
+  a[href*="scholar.google"], a[href*="orcid.org"], a[href*="linkedin.com"] { &::before { content: ""; flex: none; width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; } }
+  a[href*="scholar.google"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.4' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M10 4L1.5 8L10 12L18.5 8ZM5 10v4c2.5 2.2 7.5 2.2 10 0v-4M18.5 8v5'/%3E%3C/svg%3E"); }
+  a[href*="orcid.org"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='8.3'/%3E%3Cpath d='M6.8 8.5v5M6.8 6.2v.1M9.7 6.5v7h1.5c4.6 0 4.6-7 0-7z'/%3E%3C/svg%3E"); }
+  a[href*="linkedin.com"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round'%3E%3Crect x='1.7' y='1.7' width='16.6' height='16.6' rx='2.5'/%3E%3Cpath d='M6 8.7v5.3M6 6v.1M9.5 8.7v5.3M9.5 11c0-3 4.7-3 4.7 0v3'/%3E%3C/svg%3E"); }
+}
+.lower { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(34px, 5vw, 56px); padding-top: 38px !important; }
+.about { section { margin: 0; } h2 { margin: 0 0 12px !important; font-size: 30px; font-weight: 500; font-style: normal; line-height: 1.05; border: 0 !important; padding: 0; } p { margin: 0 0 14px; } }
+.axioms { margin-top: 6px; p { margin: 0 0 7px; } p:first-child { margin-bottom: 8px; } }   // Axiom 1 lines up with the first line of About me
+.plane { position: relative; width: 100vw; margin: auto 0 0 calc(50% - 50vw) !important; padding-top: 30px !important;
+  canvas { display: block; width: 100%; height: clamp(180px, 13.5vw + 128px, 250px); cursor: crosshair; touch-action: pan-y; 
+    // Fades out at both sides and toward the top, where the lines run up to the cusp at infinity.
+    $fade: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(180deg, transparent, rgba(0, 0, 0, .3) 20%, #000 52%);
+    -webkit-mask-image: $fade; -webkit-mask-composite: source-in; mask-image: $fade; mask-composite: intersect; }
+  canvas:focus-visible { outline: 3px solid $gold; outline-offset: -3px; } }
+.matrix { position: absolute; top: 48px; left: 50%; transform: translateX(-50%); padding: 7px 9px; background: $pale; border-radius: 8px; pointer-events: none;
+  > div { display: grid; grid-template-columns: auto auto; gap: 0 11px; padding: 0 7px; border: solid $green; border-width: 0 1.2px; border-radius: 9px / 50%; color: $green; font: 400 17px/1.25 $serif; text-align: center; } }
+
+// Publications, talks and courses
+.papers { list-style: none; padding: 0; margin: 0; li { margin-bottom: 26px; } span { display: block; } }
+.paper-title { font: 500 23px/1.3 $serif; color: $green; }
+.talk-year { display: grid; grid-template-columns: 110px minmax(0, 1fr); margin-bottom: 18px; h3 { font-size: 26px; font-weight: 400; line-height: 30px; margin: 0; } ul { list-style: none; padding: 0; margin: 0; } li { display: grid; grid-template-columns: 120px minmax(0, 1fr); margin-bottom: 14px; line-height: 1.45; } }
+.talk-place { display: block; }
+.names ul { list-style: none; padding: 0; columns: 2; li { margin-bottom: 6px; } p { margin: 0; } }
+main .list > h2:first-child { margin-top: 0; }
+.course { margin-bottom: 20px; background: $pale; border-radius: 12px; padding: 30px 36px 34px; h3 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; } p { margin: 0 0 20px; } > *:last-child { margin: 0; } }
+.button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 1px solid $green; border-radius: 6px; background: $green; color: #fff; line-height: 1; text-decoration: none; &:hover { background: #fff; color: $green; } }
+#quarto-content main > :has(.course):not(.menu) { max-width: 846px; }
+
+@media (max-width: 719.98px) {
+  html { font-size: 18px; }
+  .menu { justify-content: space-between; gap: 4px 8px; padding: 4px max(0px, (100% - 520px) / 2) !important; font-size: 18px; a { padding: 9px 0; } }
+  #quarto-content { padding: 0 20px 48px !important; }
+  #title-block-header { margin: 28px 0 20px; }
+  #quarto-content:has(.intro) .menu { padding: 10px max(0px, (100% - 520px) / 2) !important; }
+  .intro { margin: 0 -8px; --photo: clamp(112px, 32vw, 200px); --gap: clamp(14px, 4.2vw, 30px); padding: 18px 12px 18px calc(var(--photo) + var(--gap)) !important; }
+  .intro-text { h1 { font-size: clamp(31px, 6vw + 12.6px, 46px); } p { margin-top: 10px; font-size: 16px; } h1 + p { margin-top: 8px; font-size: 18px; }
+    // Smaller buttons, still beside the photo
+    p:last-child { gap: 7px; margin-top: 14px; a { min-height: 36px; padding: 0 clamp(8px, 1.8vw, 13px); gap: 5px; font-size: clamp(14px, 1vw + 10.2px, 17px); &::before { width: 16px; height: 16px; } } } }
+  .lower { display: block; padding-top: 26px !important; }
+  .axioms { margin-top: 0; }
+  .plane { padding-top: 16px !important; }
+  .matrix { top: 30px; }
+  .talk-year { grid-template-columns: 1fr; h3 { margin-bottom: 10px; } li { grid-template-columns: 100px minmax(0, 1fr); } }
+  .names ul { columns: 1; }
+  .course { padding: 22px 20px 24px; }
+}
+@media (max-width: 359px) { .menu { font-size: 16px; } }
+@media print { .strip, .menu, .plane { display: none; } }

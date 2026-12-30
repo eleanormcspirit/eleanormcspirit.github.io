@@ -1,0 +1,8 @@
+---
+title: "Teaching"
+include-before-body: [theme/strip.html, theme/menu.html]
+listing: { id: courses, contents: courses.yml, template: theme/courses.ejs, sort: false, page-size: 500 }
+---
+
+::: {#courses}
+:::

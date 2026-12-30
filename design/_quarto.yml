@@ -1,0 +1,17 @@
+project:
+  type: website
+  output-dir: _site
+  render: ["*.qmd"]
+  resources: [EM_CV.pdf, theme/fonts, theme/header.svg, theme/plane.js]
+website:
+  title: "Eleanor McSpirit"
+  description: "Eleanor McSpirit, Assistant Professor of Mathematics at Cal Poly, San Luis Obispo."
+  site-url: https://eleanormcspirit.com
+  favicon: favicon.svg
+  navbar: false
+  search: false
+format:
+  html:
+    theme: [default, theme/site.scss]
+    toc: false
+    anchor-sections: false

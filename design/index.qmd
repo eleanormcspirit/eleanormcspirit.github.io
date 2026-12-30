@@ -1,0 +1,31 @@
+---
+pagetitle: "Eleanor McSpirit"
+page-layout: custom
+aliases: [about.html]
+---
+
+```{=html}
+{{< include theme/menu.html >}}
+```
+
+::::: {.intro}
+![](photo.jpg){.portrait fig-alt="Portrait of Eleanor McSpirit"}
+
+:::: {.intro-text}
+{{< include name-and-contact.md >}}
+::::
+:::::
+
+::::: {.lower}
+:::: {.about}
+{{< include about-me.md >}}
+::::
+
+:::: {.axioms}
+{{< include axioms.md >}}
+::::
+:::::
+
+```{=html}
+{{< include theme/plane.html >}}
+```

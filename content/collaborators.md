@@ -1,0 +1,6 @@
+- [Louisa Liles](https://sites.google.com/view/louisalilesdoesmath)
+- [Alice Lin](https://www.math.harvard.edu/people/lin-alice/)
+- [Ken Ono](https://uva.theopenscholar.com/ken-ono)
+- [Larry Rolen](https://math.vanderbilt.edu/rolenl/index.html)
+- [Kristen Scheckelhoff](https://mathstats.uncg.edu/people/directory/kristen-scheckelhoff/)
+- [Adit Vishnu](https://aditvishnu.github.io)

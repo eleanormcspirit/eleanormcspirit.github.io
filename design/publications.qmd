@@ -1,0 +1,14 @@
+---
+title: "Publications"
+include-before-body: [theme/strip.html, theme/menu.html]
+listing: { id: papers, contents: publications.yml, template: theme/publications.ejs, sort: false, page-size: 500 }
+---
+
+::: {#papers}
+:::
+
+## Collaborators
+
+::: {.names}
+{{< include collaborators.md >}}
+:::

@@ -1,0 +1,25 @@
+# Conferences and workshops you attended, newest first. To add one, copy a block, paste it at the top and edit it.
+# Keep the quotation marks. Write dates as "Month Year". "place" is optional.
+
+- when: "March 2025"
+  event: "New Structures in Low-Dimensional Topology Annual Meeting"
+  place: "Simons Collaboration"
+
+- when: "September 2023"
+  event: "Merging Categorification, Gauge Theory, and Physics"
+  place: "Simons Collaboration"
+
+- when: "February 2023"
+  event: "Learning Workshop on BPS States and 3-Manifolds"
+  place: "International Center for Theoretical Physics"
+
+- when: "Summer 2022"
+  event: "PCMI on Number Theory Informed by Computation"
+
+- when: "May 2022"
+  event: "100 Years of Mock Theta Functions"
+  place: "Vanderbilt University"
+
+- when: "January 2020"
+  event: "Joint Mathematics Meetings"
+  place: "Denver"

@@ -1,0 +1,14 @@
+<nav class="menu" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="publications.html">Publications</a>
+<a href="talks.html">Talks</a>
+<a href="teaching.html">Teaching</a>
+<a href="EM_CV.pdf">CV</a>
+</nav>
+<script>
+// Put the current page in bold.
+document.querySelectorAll(".menu a").forEach(a => {
+  const page = location.pathname.split("/").pop().replace(/\.html$/, "") || "index";
+  if (a.getAttribute("href") === page + ".html") a.setAttribute("aria-current", "page");
+});
+</script>

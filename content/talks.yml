@@ -1,0 +1,91 @@
+# Your talks, newest first. To add one, copy a block, paste it at the top and edit it.
+# Keep the quotation marks. Write dates as "Month Year". "place" is optional.
+
+- when: "January 2026"
+  event: "JMM AWM Session on Recent Developments by Women in Mathematical Physics"
+
+- when: "December 2025"
+  event: "Number Theory Seminar"
+  place: "University of Cologne"
+
+- when: "October 2025"
+  event: "AMS Special Session on Modular Forms in Combinatorics and Number Theory"
+  place: "Tulane University"
+
+- when: "September 2025"
+  event: "Number Theory Seminar"
+  place: "University of Florida"
+
+- when: "August 2025"
+  event: "AMS Special Session on Recent Developments in Areas Influenced by Ramanujan’s Mathematics"
+  place: "University of Denver"
+
+- when: "December 2024"
+  event: "Joint Meetings of AMS/NZMS/AustMS, Special Session on Special Functions, *q*-Series and Beyond"
+  place: "Keynote Speaker"
+
+- when: "November 2024"
+  event: "Algebra and Number Theory Seminar"
+  place: "Oregon State University"
+
+- when: "November 2024"
+  event: "Number Theory Seminar"
+  place: "Vanderbilt University"
+
+- when: "April 2024"
+  event: "AMS Special Session on Elementary Number Theory and Elliptic Curves"
+  place: "Howard University"
+
+- when: "March 2024"
+  event: "Algebra, Geometry, and Number Theory Seminar"
+  place: "University of South Carolina"
+
+- when: "February 2024"
+  event: "Algebra and Number Theory Seminar"
+  place: "Louisiana State University"
+
+- when: "February 2024"
+  event: "The Web of Modularity"
+  place: "Tulane University"
+
+- when: "February 2024"
+  event: "Algebra Seminar"
+  place: "Virginia Tech"
+
+- when: "January 2024"
+  event: "Graduate Student Seminar"
+  place: "University of Virginia"
+
+- when: "January 2024"
+  event: "JMM AMS Special Session on Mock modular forms, physics, and applications"
+
+- when: "January 2024"
+  event: "JMM AMS Special Session on Partition Theory and *q*-Series"
+
+- when: "October 2023"
+  event: "Vanderbilt University Number Theory Seminar"
+
+- when: "October 2023"
+  event: "AMS Special Session on Number Theory and Friends"
+  place: "University of South Alabama"
+
+- when: "September 2023"
+  event: "Ramanujan–Serre Seminar"
+  place: "University of Virginia"
+
+- when: "May 2023"
+  event: "35th Automorphic Forms Workshop"
+
+- when: "April 2023"
+  event: "AMS Special Session on Hypergeometric functions, *q*-series and generalizations"
+  place: "Virtual"
+
+- when: "January 2023"
+  event: "Texas Number Theory and Combinatorics Seminar"
+
+- when: "August 2022"
+  event: "Graduate Student Seminar"
+  place: "University of Virginia"
+
+- when: "January 2022"
+  event: "JMM AMS Special Session on Modular Forms and Combinatorics"

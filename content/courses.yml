@@ -1,0 +1,15 @@
+# Your courses, newest first. To add one, copy a block, paste it at the top and edit it.
+# Keep the quotation marks. "link" is optional.
+# "term" is the heading a box goes under. Resources stays at the bottom.
+
+- term: "Spring 2027"
+  course: "MATH 1262: Calculus II"
+  description: "Techniques of integration, sequences and series, parametric curves and polar coordinates, and vectors."
+  link: "math1262/index.html"
+  link_text: "Lecture notes"
+
+- term: "Resources"
+  course: "Math Fundamentals"
+  description: "A guide to the language and reasoning behind college mathematics: sets, number systems, functions, logical statements, and problem-solving."
+  link: "fundamentals/index.html"
+  link_text: "Read the guide"

@@ -1,0 +1,14 @@
+```{=html}
+<%
+const em = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\*(.+?)\*/g, "<em>$1</em>");
+%>
+<ul class="papers list">
+<% for (const p of items) { %>
+<li <%= metadataAttrs(p) %>>
+<span class="paper-title"><% if (p.url) { %><a href="<%- p.url %>"><%= em(p.title) %></a><% } else { %><%= em(p.title) %><% } %></span>
+<span class="paper-authors"><%= em(p.authors) %></span>
+<span class="paper-venue"><%= em(p.venue) %><% if (p.arxiv) { %>. <a href="https://arxiv.org/abs/<%- p.arxiv %>">arXiv:<%- p.arxiv %></a><% } %></span>
+</li>
+<% } %>
+</ul>
+```

@@ -1,0 +1,17 @@
+```{=html}
+<%
+const em = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\*(.+?)\*/g, "<em>$1</em>");
+const terms = [...new Set(items.map(c => c.term))];
+%>
+<div class="list">
+<% for (const term of terms) { %>
+<h2><%= term %></h2>
+<% for (const c of items.filter(c => c.term === term)) { %>
+<div class="course" <%= metadataAttrs(c) %>>
+<h3><% if (c.link) { %><a href="<%= c.link %>"><%= em(c.course) %></a><% } else { %><%= em(c.course) %><% } %></h3>
+<p><%= em(c.description || "") %></p>
+<% if (c.link) { %><p><a class="button" href="<%= c.link %>"><%= em(c.link_text || "Course page") %></a></p><% } %>
+</div>
+<% } } %>
+</div>
+```

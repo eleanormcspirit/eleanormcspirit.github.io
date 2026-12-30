@@ -1,0 +1,15 @@
+---
+title: "Talks"
+include-before-body: [theme/strip.html, theme/menu.html]
+listing:
+  - { id: talks, contents: talks.yml, template: theme/talks.ejs, sort: false, page-size: 500 }
+  - { id: workshops, contents: workshops.yml, template: theme/talks.ejs, sort: false, page-size: 500 }
+---
+
+::: {#talks}
+:::
+
+## Other conferences and workshops
+
+::: {#workshops}
+:::
