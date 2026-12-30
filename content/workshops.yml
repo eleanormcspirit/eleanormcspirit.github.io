@@ -1,6 +1,14 @@
 # Conferences and workshops you attended, newest first. To add one, copy a block, paste it at the top and edit it.
 # Keep the quotation marks. Write dates as "Month Year". "place" is optional.
 
+- when: "May 2027"
+  event: "39th Automorphic Forms Workshop"
+  place: "Tulane University"
+
+- when: "October 2026"
+  event: "AIM Workshop on Modularity and Quantum Topology"
+  place: "American Institute of Mathematics, Caltech"
+
 - when: "March 2025"
   event: "New Structures in Low-Dimensional Topology Annual Meeting"
   place: "Simons Collaboration"
