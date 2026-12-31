@@ -7,11 +7,11 @@ const terms = [...new Set(items.map(c => c.term))];
 <% for (const term of terms) { %>
 <h2><%= term %></h2>
 <% for (const c of items.filter(c => c.term === term)) { %>
-<div class="course" <%= metadataAttrs(c) %>>
-<h3><% if (c.link) { %><a href="<%= c.link %>"><%= em(c.course) %></a><% } else { %><%= em(c.course) %><% } %></h3>
-<p><%= em(c.description || "") %></p>
-<% if (c.link) { %><p><a class="button" href="<%= c.link %>"><%= em(c.link_text || "Course page") %></a></p><% } %>
-</div>
+<% const tag = c.link ? "a" : "div"; %>
+<<%= tag %> class="course"<% if (c.link) { %> href="<%= c.link %>"<% } %> <%= metadataAttrs(c) %>>
+<h3><%= em(c.course) %></h3>
+<% if (c.description) { %><p><%= em(c.description) %></p><% } %>
+</<%= tag %>>
 <% } } %>
 </div>
 ```
